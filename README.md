@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+[![wakatime](https://wakatime.com/badge/user/5d6d0eb1-7f99-40de-86ef-723fcfbeb1e7.svg)](https://wakatime.com/@5d6d0eb1-7f99-40de-86ef-723fcfbeb1e7)
 <!--
 **YunaBlood/YunaBlood** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
